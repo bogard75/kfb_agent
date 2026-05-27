@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Data and outputs (ignore all data and output files except .gitkeep)
+data/*
+!data/**/.gitkeep
+output/*
+!output/**/.gitkeep
+obsidian_vault/*
+!obsidian_vault/**/.gitkeep
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
